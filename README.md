@@ -56,15 +56,15 @@ Mon approche technique combine un code propre et modulaire avec une optimisation
 * 🔧 **ADS Assainissement 33** — Application de services sous WordPress optimisée Core Web Vitals, formulaires dynamiques complexes et architecture fluide orientée CRO (Conversion Rate Optimization).
 * 🎨 **UrbanArt Wall** — Site e-commerce spécialisé dans la décoration murale avec gestion de catalogue produit lourd et paiements sécurisés.
 * 🏨 **Argana Taghazout** & **Villa Fimakech** — Plateformes vitrines haut de gamme immersives axées UI/UX et expérience utilisateur fluide.
-* 🛠️ **Stafna** — Système d'application pour l'emploi hautement scalable utilisant une architecture PostgreSQL et Supabase.
+* 🛠️ **Stafna** — Système d'application pour l'emploi hautement scalable (En cours).
 
 ---
 
 ### 📊 Statistiques GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aya-cloud1&show_icons=true&theme=tokyonight&count_private=true" alt="Aya's GitHub Stats" height="160px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aya-cloud1&layout=compact&theme=tokyonight" alt="Top Languages" height="160px" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Aya-cloud1&show_icons=true&theme=tokyonight&count_private=true" alt="Aya's GitHub Stats" height="160px" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Aya-cloud1&layout=compact&theme=tokyonight" alt="Top Languages" height="160px" />
 </p>
 
 ---
