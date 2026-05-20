@@ -60,15 +60,6 @@ Mon approche technique combine un code propre et modulaire avec une optimisation
 
 ---
 
-### 📊 Statistiques GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Aya-cloud1&show_icons=true&theme=tokyonight&count_private=true" alt="Aya's GitHub Stats" height="160px" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Aya-cloud1&layout=compact&theme=tokyonight" alt="Top Languages" height="160px" />
-</p>
-
----
-
 ### 📫 Me contacter ou collaborer
 
 * 💼 **LinkedIn :** [linkedin.com/in/ayaatyq](https://www.linkedin.com/in/ayaatyq/)
