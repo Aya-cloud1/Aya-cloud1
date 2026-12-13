@@ -42,26 +42,28 @@ Mon approche technique combine un code propre et modulaire avec une optimisation
   </tr>
 </table>
 
-* **Frontend & Styles :** Next.js, React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Sass, Tailwind CSS, Bootstrap
-* **Backend & Logiciels :** Node.js, Express.js, PHP 8+, C#, SQL Server, Visual Studio / VS Code
-* **CMS & E-commerce :** WordPress & WooCommerce (Développement de plugins sur mesure, maîtrise avancée des *Hooks Actions/Filters*, architectures de thèmes personnalisés), PrestaShop
-* **Bases de Données :** PostgreSQL, MySQL
-* **DevOps, Cloud & Outils :** Docker, Vercel, Hostinger, Git & GitHub, FileZilla, Protocoles FTP/SSH, Figma, Adobe Illustrator
+- **Frontend & Styles :** Next.js, React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Sass, Tailwind CSS, Bootstrap
+- **Backend & Logiciels :** Node.js, Express.js, PHP 8+, C#, SQL Server, Visual Studio / VS Code
+- **CMS & E-commerce :** WordPress & WooCommerce (Développement de plugins sur mesure, maîtrise avancée des *Hooks Actions/Filters*, architectures de thèmes personnalisés), PrestaShop
+- **Bases de Données :** PostgreSQL, MySQL
+- **DevOps, Cloud & Outils :** Docker, Vercel, Hostinger, Git & GitHub, FileZilla, Protocoles FTP/SSH, Figma, Adobe Illustrator
 
 ---
 
 ### 💻 Projets Majeurs Récents
 
-* 🛒 **Buy-Maroc** — Plateforme e-commerce dédiée à la promotion des produits marocains (Intégration de passerelles de paiement, optimisation de catalogue et responsive design).
-* 🔧 **ADS Assainissement 33** — Application de services sous WordPress optimisée Core Web Vitals, formulaires dynamiques complexes et architecture fluide orientée CRO (Conversion Rate Optimization).
-* 🎨 **UrbanArt Wall** — Site e-commerce spécialisé dans la décoration murale avec gestion de catalogue produit lourd et paiements sécurisés.
-* 🏨 **Argana Taghazout** & **Villa Fimakech** — Plateformes vitrines haut de gamme immersives axées UI/UX et expérience utilisateur fluide.
-* 🛠️ **Stafna** — Système d'application pour l'emploi hautement scalable (En cours).
+- 🌿 **[Chanvella](https://chanvella.com/)** — Création d'un thème sur mesure avec développement de widgets personnalisés et structuration de contenu optimisée pour le SEO technique.
+- 🚘 **[AllQuest Limo](https://allquestlimo.com/)** — Développement de pages sur mesure et implémentation avancée de règles et codes de sécurité.
+- 🚖 **[Réservation VTC Paris](https://www.reservation-vtc.paris/)** & **[Allo Taxi Beauvais](https://allo-taxi-beauvais.fr/)** — Conception de pages personnalisées, intégration de contenu et développement complet d'un plugin de réservation VTC/Taxi sur mesure.
+- 🔧 **ADS Assainissement 33** — Application de services sous WordPress optimisée Core Web Vitals, formulaires dynamiques complexes et architecture fluide orientée CRO (Conversion Rate Optimization).
+- 🎨 **UrbanArt Wall** — Site e-commerce spécialisé dans la décoration murale avec gestion de catalogue produit lourd et paiements sécurisés.
+- 🏨 **Villa Fimakech** — Plateforme vitrine haut de gamme immersive axée UI/UX et expérience utilisateur fluide.
+- 🛠️ **Stafna** — Système d'application pour l'emploi hautement scalable (En cours).
 
 ---
 
 ### 📫 Me contacter ou collaborer
 
-* 💼 **LinkedIn :** [linkedin.com/in/ayaatyq](https://www.linkedin.com/in/ayaatyq/)
-* 📧 **Email :** ayaatyq2020@gmail.com
-* 🌍 **Localisation :** Casablanca, Maroc (Disponible pour des opportunités locales et internationales en remote)
+- 💼 **LinkedIn :** [linkedin.com/in/ayaatyq](https://www.linkedin.com/in/ayaatyq/)
+- 📧 **Email :** ayaatyq2020@gmail.com
+- 🌍 **Localisation :** Casablanca, Maroc (Disponible pour des opportunités locales et internationales en remote)
